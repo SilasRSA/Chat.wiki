@@ -2,11 +2,11 @@
 
 ## Equipe
 
-- *Luis Savyo.*
-- Luis Fernando.
-- Vitória Ribeiro.
-- Rodrigo Patrício.
-- Silas Sousa.
+- **Luis Savyo.**
+- **Luis Fernando.**
+- **Vitória Ribeiro.**
+- **Rodrigo Patrício.**
+- **Silas Sousa.**
 
 CLIENTE
 USUARIO
