@@ -19,14 +19,6 @@ O troca de mensagens instantâneas oferece uma plataforma para conectar pessoas 
 - **Comunicação Ineficiente:** Elimina a demora na comunicação por e-mails, oferecendo uma maneira mais rápida de trocar mensagens.
 - **Integração Descentralizada:** Fornece um local centralizado para a comunicação em equipe.
 
-## Equipe
-
-- Luis Savyo.
-- Luis Fernando.
-- Vitória Ribeiro.
-- Rodrigo Patrício.
-- Silas Sousa.
-
 
 Esperamos que você aproveite ao máximo o aplicativo mensagens instantâneas! :)
 
