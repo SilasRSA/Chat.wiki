@@ -1,7 +1,5 @@
 ## EQUIPE
 
-## Equipe
-
 - **Luis Savyo**
 - **Luis Fernando**
 - **Vitória Ribeiro**
