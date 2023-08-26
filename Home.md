@@ -2,7 +2,7 @@
 
 O troca de mensagens instantâneas é um aplicativo de troca de conteúdo, desde textos, imagens, áudios, animações e vídeos, assim oferecendo que seus usuários se conectem e compartilhem bons momentos de forma rápida e eficaz.
 
-Principais recursos:
+## Principais Recursos
 
 - **Conversas em Tempo Real:** Mantenha conversas em tempo real com seus amigos, familiares e colegas.
 - **Compartilhamento de Mídia:** Compartilhe fotos, vídeos e arquivos com facilidade.
@@ -10,9 +10,7 @@ Principais recursos:
 
 ## Áreas de Negócio
 
-- **Comunicação Pessoal:** Facilita a comunicação entre amigos, familiares e contatos profissionais, ajudando a manter relacionamentos próximos, independentemente da distância.
-- **Trabalho em Equipe:** É uma ferramenta importante para equipes, para compartilharem atualizações e se comunicarem em tempo real.
-- **Relacionamento com o Cliente:** Oferece uma maneira direta para as empresas se conectarem com seus clientes, fornecendo suporte personalizado e oportunidades de marketing.
+O troca de mensagens instantâneas oferece uma plataforma para conectar pessoas e resolver uma variedade de necessidades, desde a comunicação pessoal, colaboração em equipes de trabalho e relacionamento com clientes e socialização. Oferecendo possibilidades em várias áreas, seja para estabelecer conexões pessoais, melhorar a agilidade em seu trabalho ou explorar novos interesses, o nosso aplicativo está aqui para melhorar sua experiência com as interações online.
 
 
 ## Problemas Resolvidos
