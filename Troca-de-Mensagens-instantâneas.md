@@ -1,1 +1,0 @@
-O Troca de mensagens instantâneas é um aplicativo de troca de conteúdo, desde textos, imagens, áudios, animações e vídeos, adicionando mais flexibilidade e rapidez na sua forma de se comunicar.
