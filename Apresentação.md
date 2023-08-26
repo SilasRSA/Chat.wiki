@@ -1,6 +1,6 @@
 ## EQUIPE
 
-- **Luis Savyo**
+- **Luiz Savyo**
 - **Luis Fernando**
 - **Vitória Ribeiro**
 - **Rodrigo Patrício**
