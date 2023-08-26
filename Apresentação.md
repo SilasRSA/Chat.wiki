@@ -2,7 +2,7 @@
 
 ## Equipe
 
-- Luis Savyo.
+- *Luis Savyo.*
 - Luis Fernando.
 - Vitória Ribeiro.
 - Rodrigo Patrício.
