@@ -8,9 +8,9 @@
 
 ## USUÁRIOS
 
-**Usuários Individuais:** usuários finais da aplicação, incluindo estudantes, profissionais e pessoas que buscam trocar mensagens e mídia. Eles podem enviar mensagens individuais, participar de grupos e personalizar seus perfis.
+**Usuários Individuais:** usuários finais da aplicação, incluindo estudantes, profissionais e pessoas que buscam trocar mensagens. Eles podem enviar mensagens individuais, participar de grupos e personalizar seus perfis.
 
-**Empresas e Grupos:** Empresas e grupos também são clientes da nossa aplicação. Eles usam a plataforma para comunicação interna entre equipes, para compartilhar informações e ter uma coordenação eficaz de projetos.
+**Empresas e Grupos:** Empresas e grupos também são clientes da nossa aplicação. Eles usam para comunicação entre equipes, para compartilhar informações e ter uma coordenação eficaz de projetos.
 
 
 ## CLIENTES
