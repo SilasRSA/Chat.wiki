@@ -15,4 +15,4 @@
 
 ## CLIENTES
 
-Nossos cliente são empresas que buscam uma experiência de troca de mensagens fluida e eficiente, que buscam uma aplicação que permita a comunicação de forma rápida e intuitiva. Eles esperam recursos de gerenciamento de conta e notificações em tempo real para manter-se atualizados sobre as conversas.
+Nossos clientes são empresas que buscam uma experiência de troca de mensagens fluida e eficiente, que buscam uma aplicação que permita a comunicação de forma rápida e intuitiva. Eles esperam recursos de gerenciamento de conta e notificações em tempo real para manter-se atualizados sobre as conversas.
