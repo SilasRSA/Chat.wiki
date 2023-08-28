@@ -6,5 +6,13 @@
 - **Rodrigo Patrício**
 - **Silas Sousa**
 
-CLIENTE
-USUARIO
+# USUÁRIOS
+
+**Usuários Individuais:** usuários finais da aplicação, incluindo estudantes, profissionais e pessoas que buscam trocar mensagens e mídia. Eles podem enviar mensagens individuais, participar de grupos e personalizar seus perfis.
+
+**Empresas e Grupos:** Empresas e grupos também são clientes da nossa aplicação. Eles usam a plataforma para comunicação interna entre equipes, para compartilhar informações e ter uma coordenação eficaz de projetos.
+
+
+# CLIENTES
+
+Nossos cliente são empresas que buscam uma experiência de troca de mensagens fluida e eficiente, que buscam uma aplicação que permita a comunicação de forma rápida e intuitiva. Eles esperam recursos de gerenciamento de conta e notificações em tempo real para manter-se atualizados sobre as conversas.
