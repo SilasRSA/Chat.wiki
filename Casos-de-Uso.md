@@ -1,5 +1,5 @@
 
-**CDU01 - FAZER CADASTRO**
+## **CDU01 - FAZER CADASTRO**
 
 **Ator:** Usuário
 **Garantia de sucesso:** Garante que um novo usuário crie uma conta.
@@ -14,13 +14,7 @@
 * Se as informações inseridas não forem válidas, o sistema exibe mensagens de erro
 
 
-
-
-
-
-
-
-**CDU02 - FAZER LOGIN**
+## **CDU02 - FAZER LOGIN**
 
 **Ator:** Usuário Cadastrado
 **Garantia de sucesso:** Garante que usuários cadastrados efetuam login.
@@ -37,7 +31,7 @@ sistema exibe interface principal
 
 
 
-**CDU03 - ENVIAR MENSAGENS**
+## **CDU03 - ENVIAR MENSAGENS**
 
 **Ator:** Usuário Logado
 **Garantia de sucesso:** O sistema garante que usuário possa enviar mensagens instantâneas com diferentes tipos de conteúdo, para outros usuários ou grupos.
@@ -52,7 +46,7 @@ sistema exibe interface principal
                                                  
 
 
-**CDU04 - CRIAR GRUPO**
+## **CDU04 - CRIAR GRUPO**
 
 **Ator:** Usuário Logado
 **Garantia de sucesso:** Garante que os usuários possam criar grupos para a comunicação com diversos contatos.
@@ -67,7 +61,7 @@ sistema exibe interface principal
 
 
 
-**CDU05 - SELECIONAR ADMINISTRADOR**
+## **CDU05 - SELECIONAR ADMINISTRADOR**
 
 **Ator:** Criador do Grupo
 **Garantia de sucesso:** Garante que usuário criador do grupo ou administrador possa selecionar um ou mais novos administradores
@@ -83,7 +77,7 @@ sistema exibe interface principal
 
 
 
-**CDU06 - EDITAR CONTA**
+## **CDU06 - EDITAR CONTA**
 
 **Ator:** Usuário Logado
 **Garantia de sucesso:** O sistema garante que usuários possam editar as informações da sua conta.
@@ -101,7 +95,7 @@ sistema exibe interface principal
 
 
 
-**CDU07 - BUSCAR MENSAGENS**
+## **CDU07 - BUSCAR MENSAGENS**
 
 **Ator:** Usuário Logado
 **Garantia de sucesso:** Garante que os usuários possam fazer busca de mensagens em uma conversa
