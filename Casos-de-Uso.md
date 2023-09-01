@@ -1,17 +1,22 @@
 
 **CDU01 - FAZER CADASTRO**
 
-   **Ator:** Usuário
-   **Garantia de sucesso:** Garante que um novo usuário crie uma conta.
+**Ator:** Usuário
+**Garantia de sucesso:** Garante que um novo usuário crie uma conta.
 
-   **Fluxo Principal** 
-   * Novo usuário abre o programa
-   * Sistema exibe opção para criar conta
-   * Usuário digita suas informações nos campos solicitados, incluindo nome, e-mail, avatar e descrição
-   * Sistema cria a conta com as informações inseridas
+**Fluxo Principal** 
+* Novo usuário abre o programa
+* Sistema exibe opção para criar conta
+* Usuário digita suas informações nos campos solicitados, incluindo nome, e-mail, avatar e descrição
+* Sistema cria a conta com as informações inseridas
  
 **Fluxo Alternativo**
 * Se as informações inseridas não forem válidas, o sistema exibe mensagens de erro
+
+
+
+
+
 
 
 
