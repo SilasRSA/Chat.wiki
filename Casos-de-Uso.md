@@ -110,41 +110,55 @@ sistema exibe interface principal
 **Fluxo Alternativo**
 * Usuário digita palavra que não está dentro da conversa, sistema exibirá mensagem de erro
 
-CDU08 - ADICIONAR USUÁRIO AO GRUPO
-Ator: Usuário administrador do grupo
-Garantia de sucesso: Garante que o usuário administrador de um grupo consiga adicionar outros usuários neste grupo.
-Fluxo Principal
-● Usuário clica no nome do grupo para acessar as informações sobre ele.
-● Clica no botão “Adicionar participantes”.
-● Pesquisa e seleciona os usuários que serão adicionados no grupo.
-● Sistema atualiza e o novo usuário é incluído no grupo.
-Fluxo Alternativo
-● O usuário pesquisado não existe, o sistema exibirá uma mensagem de erro.
-CDU09 - REMOVER USUÁRIO DO GRUPO
-Ator: Usuário administrador do grupo
-Garantia de sucesso: Garante que o usuário administrador do grupo consiga remover outros usuários do grupo.
-Fluxo Principal:
-● Usuário clica no nome do grupo para acessar as informações sobre ele.
+## CDU08 - ADICIONAR USUÁRIO AO GRUPO
+**Ator:** Usuário administrador do grupo
+**Garantia de sucesso:** Garante que o usuário administrador de um grupo consiga adicionar outros usuários neste grupo.
 
- ● Clica no nome do usuário que deseja remover do grupo.
-● Clica na opção “remover usuário do grupo”.
-● Sistema atualiza e o usuário é removido do grupo.
-CDU10 - REMOVER CONTA Ator: Usuário
-Garantia de sucesso: Garante que a conta do usuário será deletada.
-Fluxo Principal:
-● Usuário clica na sessão “Meu Perfil”.
-● O usuário clica no botão de opção “Editar conta”.
-● O usuário clica no botão “Deletar conta”.
-● Para deletar a conta, o usuário deve confirmar que é realmente o dono da
+**Fluxo Principal**
+* Usuário clica no nome do grupo para acessar as informações sobre ele.
+
+* Clica no botão “Adicionar participantes”.
+* Pesquisa e seleciona os usuários que serão adicionados no grupo.
+* Sistema atualiza e o novo usuário é incluído no grupo.
+Fluxo Alternativo
+* O usuário pesquisado não existe, o sistema exibirá uma mensagem de erro.
+
+
+## CDU09 - REMOVER USUÁRIO DO GRUPO
+**Ator:** Usuário administrador do grupo
+**Garantia de sucesso:** Garante que o usuário administrador do grupo consiga remover outros usuários do grupo.
+
+**Fluxo Principal:**
+
+* Usuário clica no nome do grupo para acessar as informações sobre ele.
+* Clica no nome do usuário que deseja remover do grupo.
+* Clica na opção “remover usuário do grupo”.
+* Sistema atualiza e o usuário é removido do grupo.
+
+
+## CDU10 - REMOVER CONTA 
+
+**Ator:** Usuário Cadastrado
+**Garantia de sucesso:** Garante que a conta do usuário será deletada.
+
+**Fluxo Principal:**
+* Usuário clica na sessão “Meu Perfil”.
+* O usuário clica no botão de opção “Editar conta”.
+* O usuário clica no botão “Deletar conta”.
+* Para deletar a conta, o usuário deve confirmar que é realmente o dono da
 conta digitando e-mail.
-● O sistema apresenta uma mensagem de confirmação, para confirmar que o
+* O sistema apresenta uma mensagem de confirmação, para confirmar que o
 usuário realmente quer deletar a conta.
-● Quando o usuário confirma, o sistema atualiza e volta para a tela principal do
+* Quando o usuário confirma, o sistema atualiza e volta para a tela principal do
 sistema, com as opções de criar conta ou fazer login.
-CDU11 - VISUALIZAR MENSAGEM
-Autor: Usuário
-Garantia de sucesso: Garante que o usuário visualize uma mensagem que foi recebida por ele.
-Fluxo Principal:
-● O usuário recebe uma notificação com a mensagem e o nome do usuário que enviou a mensagem para ele.
-● Ao clicar na notificação, o usuário é direcionado para a página de conversa com o usuário que enviou a mensagem.
-● A mensagem fica marcada como visualizada, o emissor consegue saber se o receptor visualizou ou não a mensagem.
+
+## CDU11 - VISUALIZAR MENSAGEM
+
+**Autor:** Usuário
+**Garantia de sucesso:** Garante que o usuário visualize uma mensagem que foi recebida por ele.
+
+**Fluxo Principal:**
+
+* O usuário recebe uma notificação com a mensagem e o nome do usuário que enviou a mensagem para ele.
+* Ao clicar na notificação, o usuário é direcionado para a página de conversa com o usuário que enviou a mensagem.
+* A mensagem fica marcada como visualizada, o emissor consegue saber se o receptor visualizou ou não a mensagem.
