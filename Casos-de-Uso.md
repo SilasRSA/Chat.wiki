@@ -2,6 +2,7 @@
 ## **CDU01 - FAZER CADASTRO**
 
 **Ator:** Usuário
+
 **Garantia de sucesso:** Garante que um novo usuário crie uma conta.
 
 **Fluxo Principal** 
