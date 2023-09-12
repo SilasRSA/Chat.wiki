@@ -7,3 +7,8 @@
 </Div>
 
 ## **DIAGRAMA DE SEQUÊNCIA PARA CDU02**
+
+</br>
+<Div align="center" >
+    <img src="https://github.com/SilasRSA/Chat/assets/79548192/3b981395-bec2-4182-8cc7-5b70e02bbbfd" width=200px" />
+</Div>
