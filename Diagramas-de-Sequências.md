@@ -1,5 +1,3 @@
-[Diagramas de Sequência]
-
 ## **DIAGRAMA DE SEQUÊNCIA PARA CDU01**
 
 </br>
