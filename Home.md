@@ -2,7 +2,7 @@
 
 O troca de mensagens instantâneas é um aplicativo de troca de conteúdo, desde textos, imagens, áudios, animações e vídeos, assim oferecendo que seus usuários se conectem e compartilhem bons momentos de forma rápida e eficaz.
 
-![WhatsApp Image 2023-09-04 at 15 37 53 (2)](https://github.com/SilasRSA/Chat/assets/129680794/3c2ea846-07c7-44c1-b127-5e09cca7edae)
+![WhatsApp Image 2023-09-04 at 15 37 53 (2) (1)](https://github.com/SilasRSA/Chat/assets/129680794/d2b3f7a7-d7d5-4f2c-b596-6b554aed26c4)
 
 
 ## Principais Recursos
