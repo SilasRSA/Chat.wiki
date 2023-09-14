@@ -3,18 +3,25 @@
 </br>
 </br>
 <Div align="center">
- <img src="https://github.com/SilasRSA/Chat/assets/79548192/79ec3d0b-e290-457a-8a6d-50a207aa85fb" width=200px />
+ <img src="https://github.com/SilasRSA/Chat/assets/79548192/79ec3d0b-e290-457a-8a6d-50a207aa85fb" width=300px />
 </Div>
 
 ## **DIAGRAMA DE SEQUÊNCIA PARA CDU02**
 
 </br>
 <Div align="center" >
-    <img src="https://github.com/SilasRSA/Chat/assets/79548192/3b981395-bec2-4182-8cc7-5b70e02bbbfd" width=200px" />
+    <img src="https://github.com/SilasRSA/Chat/assets/79548192/3b981395-bec2-4182-8cc7-5b70e02bbbfd" width="300px" />
 </Div>
 
 ## **DIAGRAMA DE SEQUÊNCIA PARA CDU03**
 </br>
 <Div align="center">
-  <img src="https://github.com/SilasRSA/Chat/assets/79548192/5ea29b3a-0e84-441a-bc92-36e742bb34b7" width="350px" />
+  <img src="https://github.com/SilasRSA/Chat/assets/79548192/5ea29b3a-0e84-441a-bc92-36e742bb34b7" width="300px" />
+</Div>
+
+
+## **DIAGRAMA DE SEQUÊNCIA PARA CDU04**
+</br>
+<Div align="center">
+  <img src="https://github.com/SilasRSA/Chat/assets/79548192/ac405764-cf3c-49a4-9b94-025dc3c76b17" />
 </Div>
