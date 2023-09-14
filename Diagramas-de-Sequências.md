@@ -1,3 +1,4 @@
+
 ## **DIAGRAMA DE SEQUÊNCIA PARA CDU01**
 
 </br>
@@ -30,6 +31,12 @@
 </br>
 <Div align="center">
   <img src="https://github.com/SilasRSA/Chat/assets/79548192/093b22bb-83c7-4f36-80e1-e8774b38fdef" />
+</Div>
+
+## **DIAGRAMA DE SEQUÊNCIA PARA CDU06**
+</br>
+<Div align="center">
+  <img src="https://github.com/SilasRSA/Chat/assets/79548192/4280e89f-3c58-4844-aed3-07639e5a1d6d" />
 </Div>
 
 ## **DIAGRAMA DE SEQUÊNCIA PARA CDU11**
