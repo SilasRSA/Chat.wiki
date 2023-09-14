@@ -25,3 +25,11 @@
 <Div align="center">
   <img src="https://github.com/SilasRSA/Chat/assets/79548192/ac405764-cf3c-49a4-9b94-025dc3c76b17" />
 </Div>
+
+## **DIAGRAMA DE SEQUÊNCIA PARA CDU11**
+</br>
+<Div align="center">
+  <img src="https://github.com/SilasRSA/Chat/assets/79548192/4bbadd90-497d-4070-a29e-2c06eac156fa" />
+</Div>
+
+
