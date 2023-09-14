@@ -12,3 +12,9 @@
 <Div align="center" >
     <img src="https://github.com/SilasRSA/Chat/assets/79548192/3b981395-bec2-4182-8cc7-5b70e02bbbfd" width=200px" />
 </Div>
+
+## **DIAGRAMA DE SEQUÊNCIA PARA CDU03**
+</br>
+<Div align="center">
+  <img src="https://github.com/SilasRSA/Chat/assets/79548192/5ea29b3a-0e84-441a-bc92-36e742bb34b7" width="350px" />
+</Div>
