@@ -1,1 +1,1 @@
-![CasosDeUsoF](https://github.com/SilasRSA/Chat/assets/129680794/b8c8016c-9659-486a-9893-f104f2bd3d1d)
+![DiagramaDeCasosDeUso](https://github.com/SilasRSA/Chat/assets/129680794/a106da7f-6ae8-446f-9a64-258d21506f0a)
