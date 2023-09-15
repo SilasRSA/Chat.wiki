@@ -42,7 +42,7 @@
 ## **DIAGRAMA DE SEQUÊNCIA PARA CDU07**
 </br>
 <Div align="center">
-  <img src="https://github.com/SilasRSA/Chat/assets/79548192/11551860-fe9d-4070-aba8-ee7e3b04a534" />
+  <img src="https://github.com/SilasRSA/Chat/assets/79548192/78b43f6f-e04e-4113-aee0-ab8610fd2285" />
 </Div>
 
 ## **DIAGRAMA DE SEQUÊNCIA PARA CDU11**
